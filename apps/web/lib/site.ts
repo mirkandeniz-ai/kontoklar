@@ -30,9 +30,9 @@ export const PORTFOLIO_HOME_URL = `${PORTFOLIO_URL}/#start`;
 
 export const OWNER_NAME = "Mirkan Deniz Günkaya";
 
-export const GITHUB_PROFILE_URL = "https://github.com/mirkan-morgenfels-ai";
+export const GITHUB_PROFILE_URL = "https://github.com/mirkandeniz-ai";
 
-export const REPO_URL = "https://github.com/mirkan-morgenfels-ai/kontoklar";
+export const REPO_URL = "https://github.com/mirkandeniz-ai/kontoklar";
 
 export const PROJECTS: readonly Project[] = [
   {

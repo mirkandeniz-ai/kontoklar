@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mirkan-morgenfels-ai/kontoklar/actions/workflows/ci.yml"><img src="https://github.com/mirkan-morgenfels-ai/kontoklar/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/mirkandeniz-ai/kontoklar/actions/workflows/ci.yml"><img src="https://github.com/mirkandeniz-ai/kontoklar/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
 </p>
 
@@ -247,7 +247,7 @@ Datenquelle: Statistisches Bundesamt (Destatis), GENESIS-Online, Tabellen 61111-
 Voraussetzungen: Node.js 22 (mindestens 22.13; 24 und ab 26 gehen ebenfalls), pnpm 10 (die Version 10.34.5 ist über `packageManager` in `package.json` festgelegt).
 
 ```bash
-git clone https://github.com/mirkan-morgenfels-ai/kontoklar.git
+git clone https://github.com/mirkandeniz-ai/kontoklar.git
 cd kontoklar
 pnpm install
 cp apps/web/.env.example apps/web/.env.local
@@ -407,8 +407,8 @@ Alle Projekte, Werdegang und Kontakt stehen auf [mirkandeniz.de](https://mirkand
 
 | Projekt | Worum es geht | Links |
 |---|---|---|
-| **DepotDoktor** | Depot-Steuer- und Performance-Analyzer für Broker-CSV-Exporte. Die Auswertung läuft vollständig im Browser. | [Live-Demo](https://depotdoktor.mirkandeniz.de/projects/depotdoktor) · [Quellcode](https://github.com/mirkan-morgenfels-ai/depotdoktor) |
-| **NetzRadar** | Anomalie-Erkennung in Transaktionsnetzwerken: klassische Baselines und Gradient Boosting gegen Graph Neural Networks, mit zeitlichem Split und PR-AUC. | [Live-Demo](https://netzradar.mirkandeniz.de/projects/netzradar) · [Quellcode](https://github.com/mirkan-morgenfels-ai/netzradar) |
+| **DepotDoktor** | Depot-Steuer- und Performance-Analyzer für Broker-CSV-Exporte. Die Auswertung läuft vollständig im Browser. | [Live-Demo](https://depotdoktor.mirkandeniz.de/projects/depotdoktor) · [Quellcode](https://github.com/mirkandeniz-ai/depotdoktor) |
+| **NetzRadar** | Anomalie-Erkennung in Transaktionsnetzwerken: klassische Baselines und Gradient Boosting gegen Graph Neural Networks, mit zeitlichem Split und PR-AUC. | [Live-Demo](https://netzradar.mirkandeniz.de/projects/netzradar) · [Quellcode](https://github.com/mirkandeniz-ai/netzradar) |
 
 ## Lizenz
 

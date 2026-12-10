@@ -88,7 +88,7 @@ test("inflation card names its source and never calls sample values official", a
     await expect(page.getByText("Teilindizes nach COICOP-Abteilung (Beispielwerte)")).toBeVisible();
     await expect(page.getByRole("main")).not.toContainText("Amtliche");
     await expect(stat(page, "Gesamtrate (Beispielwert)").getByTestId("stat-value")).toHaveCSS("color", SLATE);
-    await expect(page.getByTestId("inflation-readme-link")).toHaveAttribute("href", "https://github.com/mirkan-morgenfels-ai/kontoklar#readme");
+    await expect(page.getByTestId("inflation-readme-link")).toHaveAttribute("href", "https://github.com/mirkandeniz-ai/kontoklar#readme");
   } else {
     await expect(page.getByText("Amtliche Gesamtrate", { exact: true })).toBeVisible();
     await expect(page.getByText("Verbraucherpreisindex insgesamt", { exact: true })).toBeVisible();
@@ -313,7 +313,7 @@ test("project header shows the honest pipeline status and figures from genauigke
   await expect(figures).toContainText(`${germanPercent(ACCURACY.accuracyAssigned, 1)} der zugeordneten richtig`);
   await expect(page.getByTestId("accuracy-doc-link")).toHaveAttribute(
     "href",
-    "https://github.com/mirkan-morgenfels-ai/kontoklar/blob/main/docs/genauigkeit.md",
+    "https://github.com/mirkandeniz-ai/kontoklar/blob/main/docs/genauigkeit.md",
   );
 });
 
