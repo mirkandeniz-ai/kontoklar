@@ -22,7 +22,7 @@ const LEGAL_PAGES = [
   { path: "/nutzungsbedingungen", heading: "Nutzungsbedingungen", title: "Nutzungsbedingungen · KontoKlar" },
 ];
 const LEGAL_UPDATED = "01.11.2026";
-const REPO_BASE = "https://github.com/mirkan-morgenfels-ai";
+const REPO_BASE = "https://github.com/mirkandeniz-ai";
 const KONTOKLAR_REPO = `${REPO_BASE}/kontoklar`;
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://kontoklar.mirkandeniz.de").replace(/\/+$/, "");
 const LEGACY_HOST = "kontoklar-eight.vercel.app";
@@ -222,7 +222,7 @@ test("footer and project page link the public repository and mirkandeniz.de", as
     await page.goto(target);
     await expect(page.getByRole("main").getByRole("link", { name: /^(MIT-Lizenz|GitHub)/ }).first()).toHaveAttribute(
       "href",
-      /^https:\/\/github\.com\/mirkan-morgenfels-ai\/kontoklar/,
+      /^https:\/\/github\.com\/mirkandeniz-ai\/kontoklar/,
     );
   }
 });

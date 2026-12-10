@@ -38,9 +38,9 @@ describe("PROJECTS", () => {
     ]);
   });
 
-  it("points to its public repository under mirkan-morgenfels-ai", () => {
-    expect(REPO_URL).toBe("https://github.com/mirkan-morgenfels-ai/kontoklar");
-    expect(repoFileUrl("docs/genauigkeit.md")).toBe("https://github.com/mirkan-morgenfels-ai/kontoklar/blob/main/docs/genauigkeit.md");
+  it("points to its public repository under mirkandeniz-ai", () => {
+    expect(REPO_URL).toBe("https://github.com/mirkandeniz-ai/kontoklar");
+    expect(repoFileUrl("docs/genauigkeit.md")).toBe("https://github.com/mirkandeniz-ai/kontoklar/blob/main/docs/genauigkeit.md");
   });
 
 });
@@ -52,7 +52,7 @@ describe("navigation", () => {
     expect(NAV_LINKS.filter((link) => !link.external).map((link) => link.href)).toEqual(["/projects/kontoklar"]);
     expect(NAV_LINKS.at(-1)?.href).toBe("https://mirkandeniz.de/projekte");
     expect(PORTFOLIO_PROJECTS_URL).toBe(`${PORTFOLIO_URL}/projekte`);
-    expect(GITHUB_PROFILE_URL).toBe("https://github.com/mirkan-morgenfels-ai");
+    expect(GITHUB_PROFILE_URL).toBe("https://github.com/mirkandeniz-ai");
   });
 
   it("leads back to the website mirkandeniz.de", () => {
