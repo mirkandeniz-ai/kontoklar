@@ -21,7 +21,7 @@
     "@upstash/redis": "^1.40.0",
     "next": "^16.4.6",
     "openai": "^7.45.1",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "recharts": "^3.3.0"
