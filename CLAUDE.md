@@ -54,7 +54,7 @@ apps/web/                             Next.js-App (Paket web)
                                       aktiven Link), SiteFooter, ProjectHero, SectionHeader, StatTile
                                       (+ value-unit.ts), StatusPage, LegalNav, buttons.ts, motif.tsx (Hero-Ornament,
                                       Upload-Glyphe), PortfolioTransition (Client, + transition.ts: Überleitung von
-                                      560 ms bei Links zu mirkandeniz.de und den Schwesterprojekten, dann echter Klick
+                                      920 ms bei Links zu mirkandeniz.de und den Schwesterprojekten, dann echter Klick
                                       wegen noreferrer; nicht bei reduzierter Bewegung oder Zusatztasten; setzt
                                       data-transition-ready an <html>)
   lib/site.ts                         Projekte K1 bis K3 (kicker, Nummer, Thema, Adresse), Navigation, Rechtslinks, REPO_URL,
